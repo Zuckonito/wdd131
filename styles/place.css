@@ -1,0 +1,107 @@
+:root {
+    --primary-color: #d52b1e;      /* Rojo bandera */
+    --secondary-color: #0039a6;    /* Azul bandera */
+    --bg-light: #ffffff;
+    --card-bg: rgba(255, 255, 255, 0.88);
+    --text-dark: #1a1a1a;
+    --text-light: #ffffff;
+    --border-color: #e0e0e0;
+    --heading-font: 'Montserrat', sans-serif;
+    --body-font: 'Roboto', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+    line-height: 1.5;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    text-align: center;
+    padding: 1.25rem 1rem;
+    border-bottom: 12px solid var(--secondary-color);
+}
+
+header h1 {
+    font-family: var(--heading-font);
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+}
+
+/* Hero Image */
+.hero {
+    width: 100%;
+    border-bottom: 6px solid var(--primary-color);
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card {
+    padding: 1.5rem 1rem;
+    background-color: var(--bg-light);
+}
+
+.data {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.card h2 {
+    font-family: var(--heading-font);
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.weather-svg {
+    display: block;
+    margin: 0 auto 1rem auto;
+    width: 75px;
+    height: 75px;
+}
+
+
+.info-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.45rem 0.75rem;
+    font-size: 0.95rem;
+}
+
+.info-list dt {
+    font-weight: 700;
+    text-align: right;
+}
+
+.info-list dd {
+    text-align: left;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    text-align: center;
+    padding: 1.25rem 1rem;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0.25rem 0;
+}

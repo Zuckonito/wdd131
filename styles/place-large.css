@@ -1,0 +1,72 @@
+@media screen and (min-width: 768px) {
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    main {
+        position: relative;
+        width: 100%;
+        min-height: 600px;
+    }
+
+    .hero {
+        border-bottom: none;
+    }
+
+    .hero img {
+        width: 100%;
+        height: 75vh;
+        min-height: 600px;
+        max-height: 850px;
+        object-fit: cover;
+    }
+
+    /* Overlay Cards */
+    .card {
+        position: absolute;
+        background-color: var(--card-bg);
+        backdrop-filter: blur(4px);
+        border-radius: 4px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+        padding: 0 0 1.25rem 0;
+        width: 310px;
+        border-bottom: none;
+    }
+
+    .data {
+        top: 2rem;
+        left: 2rem;
+    }
+
+    .weather {
+        bottom: 2rem;
+        right: 2rem;
+    }
+
+    /* Offset Banner Headings inside Cards */
+    .card h2 {
+        background-color: var(--secondary-color);
+        color: var(--text-light);
+        text-align: left;
+        padding: 0.65rem 1.25rem;
+        margin: 0.85rem 1.25rem 1rem -0.65rem;
+        font-size: 1.35rem;
+        box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .weather-svg {
+        display: none;
+    }
+
+   
+    .weather h2::after {
+        content: " ⛅";
+        margin-left: 0.5rem;
+        font-size: 1.4rem;
+    }
+
+    .info-list {
+        padding: 0 1rem;
+        font-size: 0.9rem;
+    }
+}

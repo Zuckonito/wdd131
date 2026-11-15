@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chile - Country Information & Weather</title>
+    <meta name="description" content="Explore key data, geography, culture, and current weather conditions in Chile.">
+    <meta name="author" content="Sebastian Medina">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="styles/place.css">
+    <link rel="stylesheet" href="styles/place-large.css" media="(min-width: 768px)">
+    
+    <!-- JavaScript with defer -->
+    <script src="scripts/place.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Chile</h1>
+    </header>
+
+    <main>
+        <div class="hero">
+            <picture>
+                <source srcset="images/hero-large.webp" media="(min-width: 768px)">
+                <img src="images/hero-small.webp" alt="Scenic landscape of Torres del Paine in Chile" width="500" height="750">
+            </picture>
+        </div>
+
+        <section class="card data">
+            <h2>Data</h2>
+            <dl class="info-list">
+                <dt>Area:</dt>
+                <dd>756,102 sq km</dd>
+                <dt>Population:</dt>
+                <dd>19,629,590</dd>
+                <dt>Capital:</dt>
+                <dd>Santiago</dd>
+                <dt>Languages:</dt>
+                <dd>Spanish</dd>
+                <dt>Currency:</dt>
+                <dd>Chilean Peso (CLP)</dd>
+                <dt>Time Zone:</dt>
+                <dd>UTC-4 / UTC-3</dd>
+                <dt>Calling Code:</dt>
+                <dd>+56</dd>
+                <dt>Internet TLD:</dt>
+                <dd>.cl</dd>
+            </dl>
+        </section>
+
+        <section class="card weather">
+            <h2>Weather</h2>
+            <img src="images/weather-icon.svg" alt="Partly Cloudy Weather Icon" class="weather-svg" width="80" height="80">
+            <dl class="info-list">
+                <dt>Temperature:</dt>
+                <dd><span id="temp">8</span> °C</dd>
+                <dt>Conditions:</dt>
+                <dd>Partly Cloudy</dd>
+                <dt>Wind:</dt>
+                <dd><span id="wind">12</span> km/h</dd>
+                <dt>Wind Chill:</dt>
+                <dd><span id="windchill"></span></dd>
+            </dl>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> Sebastian Medina Chile</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>
