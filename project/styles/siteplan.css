@@ -232,3 +232,21 @@ footer {
     font-size: 0.9rem;
     margin-top: 3rem;
 }
+
+/* viejo css inline corregido */
+.swatch-primary {
+    background-color: var(--primary-color);
+}
+
+.swatch-bg {
+    background-color: var(--bg-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.swatch-accent {
+    background-color: var(--accent-color);
+}
+
+.swatch-text {
+    background-color: var(--text-color);
+}
