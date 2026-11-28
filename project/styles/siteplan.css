@@ -1,0 +1,234 @@
+/* colores variables de paleta de colores */
+:root {
+    --primary-color: #1B4332;
+    --bg-color: #F8F9FA;
+    --accent-color: #D97706;
+    --text-color: #1F2937;
+    --card-bg: #FFFFFF;
+    --border-color: #DEE2E6;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+/* header */
+header {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    padding: 1.5rem 1rem;
+}
+
+.header-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.logo-circle {
+    background-color: #FFFFFF;
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.doc-label {
+    display: block;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0.9;
+    margin-bottom: 0.2rem;
+}
+
+header h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.85rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* layout del contenido principal */
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1.25rem;
+}
+
+.plan-section {
+    margin-bottom: 2.5rem;
+}
+
+h2 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--primary-color);
+    font-size: 1.35rem;
+    font-weight: 700;
+    display: inline-block;
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 0.25rem;
+    margin-bottom: 1rem;
+}
+
+p {
+    margin-bottom: 0.75rem;
+}
+
+.domain-note code,
+p code {
+    background-color: #E9ECEF;
+    color: var(--primary-color);
+    padding: 0.15rem 0.45rem;
+    border-radius: 4px;
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+/* lista de escenarios */
+.scenarios-list {
+    padding-left: 1.5rem;
+}
+
+.scenarios-list li {
+    margin-bottom: 0.5rem;
+}
+
+/* Color Schema Cards */
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.color-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.swatch {
+    height: 75px;
+    width: 100%;
+}
+
+.color-info {
+    padding: 0.75rem;
+}
+
+.color-info strong {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    color: var(--text-color);
+}
+
+.color-info span {
+    font-size: 0.85rem;
+    color: #4B5563;
+}
+
+/* seccion de fuentes (tipografia) */
+.typography-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.type-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.1rem;
+}
+
+.type-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.font-heading-sample {
+    font-family: 'Poppins', sans-serif;
+}
+
+.font-body-sample {
+    font-family: 'Inter', sans-serif;
+}
+
+.sample-text {
+    background-color: var(--bg-color);
+    padding: 0.65rem;
+    border-radius: 5px;
+    border-left: 4px solid var(--accent-color);
+    margin-top: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.heading-font {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.body-font {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+}
+
+/* Wireframes Section */
+.wireframes-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: flex-start;
+    margin-top: 1rem;
+}
+
+.wireframe-box {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: center;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.wireframe-box figcaption {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+}
+
+.wireframe-box svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* footer */
+footer {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 1.25rem;
+    font-size: 0.9rem;
+    margin-top: 3rem;
+}

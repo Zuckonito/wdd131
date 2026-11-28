@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website Planning Document for ClearBudget, a personal expense and budget tracker web application.">
+    <meta name="author" content="Tu Nombre Aquí">
+    <title>ClearBudget | Website Planning Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo-circle" aria-hidden="true">
+                <!-- icono SVG (CUIDADO NO BORRAR!!!!) -->
+                <svg viewBox="0 0 64 64" width="44" height="44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="8" y="16" width="48" height="34" rx="6" fill="#1B4332"/>
+                    <path d="M42 28H56V38H42C39.2386 38 37 35.7614 37 33C37 30.2386 39.2386 28 42 28Z" fill="#D97706"/>
+                    <circle cx="42" cy="33" r="2.5" fill="#F8F9FA"/>
+                    <path d="M16 16V13C16 10.7909 17.7909 9 20 9H46" stroke="#1B4332" stroke-width="4" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <div class="header-text">
+                <span class="doc-label">WEBSITE PLANNING DOCUMENT</span>
+                <h1>ClearBudget</h1>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. nombre del sitio -->
+        <section class="plan-section">
+            <h2>Site Name</h2>
+            <p><strong>ClearBudget</strong> This name was chosen because it directly communicates transparency, simplicity, and financial control. It reflects a clutter-free tool where users can clearly see how much money they have left and where their expenses go without complicated banking jargon.</p>
+            <p class="domain-note">Possible domain: <code>clearbudget-app.org</code></p>
+        </section>
+
+        <!-- 2. prpsito -->
+        <section class="plan-section">
+            <h2>Site Purpose</h2>
+            <p>The purpose of ClearBudget is to provide a fast, private, and browser-based personal finance tracker. Users can set an initial budget, log individual expenses, assign them to categories (such as Food, Transport, Housing, and Entertainment), and monitor their real-time remaining balance. All financial data is stored locally in the user's browser via <code>localStorage</code> so each user maintains their own private records without needing an account or backend server. Finally, a one-click report generator summarizes total spending, remaining funds, and a category-by-category breakdown.</p>
+        </section>
+
+        <!-- 3. escenarios -->
+        <section class="plan-section">
+            <h2>Scenarios</h2>
+            <ul class="scenarios-list">
+                <li>How much of my monthly budget do I have left after logging today's grocery and transportation expenses?</li>
+                <li>Which spending category is taking up the largest percentage of my money this month?</li>
+                <li>How can I generate a quick summary report of all my recorded expenses and totals to review at the end of the week?</li>
+            </ul>
+        </section>
+
+        <!-- 4. colorimetria -->
+        <section class="plan-section">
+            <h2>Color Schema</h2>
+            <p>This palette pairs a trustworthy financial forest green with a clean off-white canvas and warm amber accents for key actions.</p>
+            
+            <div class="color-grid">
+                <div class="color-card">
+                    <div class="swatch" style="background-color: #1B4332;"></div>
+                    <div class="color-info">
+                        <strong>#1B4332</strong>
+                        <span>Header, footer, headings, borders</span>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="swatch" style="background-color: #F8F9FA; border-bottom: 1px solid #dee2e6;"></div>
+                    <div class="color-info">
+                        <strong>#F8F9FA</strong>
+                        <span>Main page background</span>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="swatch" style="background-color: #D97706;"></div>
+                    <div class="color-info">
+                        <strong>#D97706</strong>
+                        <span>Primary buttons, accents, highlights</span>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="swatch" style="background-color: #1F2937;"></div>
+                    <div class="color-info">
+                        <strong>#1F2937</strong>
+                        <span>Body paragraphs and data text</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. fuentes -->
+        <section class="plan-section">
+            <h2>Typography</h2>
+            <div class="typography-grid">
+                <div class="type-card">
+                    <h3 class="font-heading-sample">Poppins (Bold/Semi-Bold)</h3>
+                    <p><strong>Usage:</strong> Site title, section headings (H1-H3), and summary balance numbers.</p>
+                    <p class="sample-text heading-font">The quick brown fox jumps over the lazy dog — $1,250.00</p>
+                </div>
+
+                <div class="type-card">
+                    <h3 class="font-body-sample">Inter (Regular/Medium)</h3>
+                    <p><strong>Usage:</strong> Body text, expense table rows, form labels, category tags, and generated report details.</p>
+                    <p class="sample-text body-font">The quick brown fox jumps over the lazy dog — $1,250.00</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. frames de pantalla -->
+        <section class="plan-section">
+            <h2>Wireframes</h2>
+            <p>Below are the low-fidelity layout wireframes for the ClearBudget home page in both Mobile and Desktop viewports.</p>
+            
+            <div class="wireframes-container">
+                <!-- frame del celu -->
+                <figure class="wireframe-box">
+                    <figcaption>Mobile View (375px)</figcaption>
+                    <svg viewBox="0 0 260 540" width="260" height="540" role="img" aria-label="Mobile wireframe layout showing stacked header, budget summary cards, add expense form, expense list, and generate report button">
+                        <!-- frame pantalla -->
+                        <rect x="5" y="5" width="250" height="530" rx="16" fill="#FFFFFF" stroke="#1B4332" stroke-width="3"/>
+                        <!-- header -->
+                        <rect x="5" y="5" width="250" height="45" rx="12" fill="#1B4332"/>
+                        <circle cx="30" cy="27" r="10" fill="#F8F9FA"/>
+                        <rect x="48" y="21" width="90" height="12" rx="3" fill="#F8F9FA"/>
+                        
+                        <!-- sumarizacion cartas de budget -->
+                        <rect x="20" y="65" width="220" height="42" rx="6" fill="#E9ECEF" stroke="#1B4332" stroke-width="1.5"/>
+                        <text x="32" y="90" font-family="Inter, sans-serif" font-size="11" fill="#1F2937">Total Budget: $0.00 [Edit]</text>
+                        
+                        <rect x="20" y="115" width="105" height="42" rx="6" fill="#E9ECEF" stroke="#1B4332" stroke-width="1.5"/>
+                        <text x="30" y="140" font-family="Inter, sans-serif" font-size="11" fill="#1F2937">Spent: $0.00</text>
+                        
+                        <rect x="135" y="115" width="105" height="42" rx="6" fill="#E9ECEF" stroke="#1B4332" stroke-width="1.5"/>
+                        <text x="143" y="140" font-family="Inter, sans-serif" font-size="11" fill="#1F2937">Left: $0.00</text>
+
+                        <!-- gastos (formulario) -->
+                        <rect x="20" y="172" width="220" height="145" rx="6" fill="#F8F9FA" stroke="#ADB5BD" stroke-width="1.5"/>
+                        <text x="30" y="192" font-family="Poppins, sans-serif" font-size="11" font-weight="bold" fill="#1B4332">+ Add New Expense</text>
+                        <rect x="30" y="202" width="200" height="24" rx="4" fill="#FFFFFF" stroke="#CED4DA"/>
+                        <text x="38" y="218" font-family="Inter, sans-serif" font-size="10" fill="#6C757D">Expense Name</text>
+                        <rect x="30" y="232" width="95" height="24" rx="4" fill="#FFFFFF" stroke="#CED4DA"/>
+                        <text x="38" y="248" font-family="Inter, sans-serif" font-size="10" fill="#6C757D">Amount ($)</text>
+                        <rect x="135" y="232" width="95" height="24" rx="4" fill="#FFFFFF" stroke="#CED4DA"/>
+                        <text x="142" y="248" font-family="Inter, sans-serif" font-size="10" fill="#6C757D">Category v</text>
+                        <rect x="30" y="268" width="200" height="32" rx="5" fill="#D97706"/>
+                        <text x="95" y="288" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Save Expense</text>
+
+                        <!-- gastos recientes -->
+                        <rect x="20" y="330" width="220" height="115" rx="6" fill="#F8F9FA" stroke="#ADB5BD" stroke-width="1.5"/>
+                        <text x="30" y="350" font-family="Poppins, sans-serif" font-size="11" font-weight="bold" fill="#1B4332">Expense History</text>
+                        <line x1="30" y1="360" x2="230" y2="360" stroke="#CED4DA"/>
+                        <rect x="30" y="368" width="200" height="20" rx="3" fill="#FFFFFF"/>
+                        <text x="36" y="381" font-family="Inter, sans-serif" font-size="9" fill="#1F2937">Groceries (Food) - $45.00 [X]</text>
+                        <rect x="30" y="394" width="200" height="20" rx="3" fill="#FFFFFF"/>
+                        <text x="36" y="407" font-family="Inter, sans-serif" font-size="9" fill="#1F2937">Bus Pass (Transport) - $20.00 [X]</text>
+
+                        <!-- generar reporte (boton) -->
+                        <rect x="20" y="458" width="220" height="36" rx="6" fill="#1B4332"/>
+                        <text x="72" y="480" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Generate Full Report</text>
+
+                        <!-- 1er footer -->
+                        <rect x="5" y="505" width="250" height="30" rx="8" fill="#1B4332"/>
+                    </svg>
+                </figure>
+
+                <!-- frame de pc -->
+                <figure class="wireframe-box">
+                    <figcaption>Desktop View (1024px+)</figcaption>
+                    <svg viewBox="0 0 540 380" width="540" height="380" role="img" aria-label="Desktop wireframe layout showing top header, three horizontal summary cards, two-column workspace for form and expense list, and bottom report section">
+                        <!-- ventana (navegador) -->
+                        <rect x="5" y="5" width="530" height="370" rx="10" fill="#FFFFFF" stroke="#1B4332" stroke-width="3"/>
+                        <!-- header -->
+                        <rect x="5" y="5" width="530" height="45" rx="8" fill="#1B4332"/>
+                        <circle cx="32" cy="27" r="11" fill="#F8F9FA"/>
+                        <rect x="52" y="21" width="120" height="12" rx="3" fill="#F8F9FA"/>
+                        <rect x="410" y="18" width="105" height="18" rx="4" fill="#D97706"/>
+                        <text x="422" y="30" font-family="Inter, sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF">Generate Report</text>
+
+                        <!-- fila de cartas de 3 KPI  -->
+                        <rect x="25" y="65" width="155" height="50" rx="6" fill="#E9ECEF" stroke="#1B4332" stroke-width="1.5"/>
+                        <text x="40" y="94" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#1F2937">Total Budget:$1,000</text>
+
+                        <rect x="192" y="65" width="155" height="50" rx="6" fill="#E9ECEF" stroke="#1B4332" stroke-width="1.5"/>
+                        <text x="215" y="94" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#1F2937">Total Spent: $320</text>
+
+                        <rect x="360" y="65" width="155" height="50" rx="6" fill="#E9ECEF" stroke="#1B4332" stroke-width="1.5"/>
+                        <text x="382" y="94" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#1F2937">Remaining: $680</text>
+
+                        <!-- columna izquierda: budget y expense form -->
+                        <rect x="25" y="130" width="210" height="195" rx="6" fill="#F8F9FA" stroke="#ADB5BD" stroke-width="1.5"/>
+                        <text x="38" y="152" font-family="Poppins, sans-serif" font-size="11" font-weight="bold" fill="#1B4332">Set Budget &amp; Add Expense</text>
+                        <rect x="38" y="164" width="184" height="24" rx="4" fill="#FFFFFF" stroke="#CED4DA"/>
+                        <text x="46" y="180" font-family="Inter, sans-serif" font-size="10" fill="#6C757D">Description</text>
+                        <rect x="38" y="196" width="184" height="24" rx="4" fill="#FFFFFF" stroke="#CED4DA"/>
+                        <text x="46" y="212" font-family="Inter, sans-serif" font-size="10" fill="#6C757D">Amount ($)</text>
+                        <rect x="38" y="228" width="184" height="24" rx="4" fill="#FFFFFF" stroke="#CED4DA"/>
+                        <text x="46" y="244" font-family="Inter, sans-serif" font-size="10" fill="#6C757D">Select Category v</text>
+                        <rect x="38" y="266" width="184" height="32" rx="5" fill="#D97706"/>
+                        <text x="92" y="286" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Add Expense</text>
+
+                        <!-- columna derecha: (expense table + report output area -->
+                        <rect x="250" y="130" width="265" height="195" rx="6" fill="#F8F9FA" stroke="#ADB5BD" stroke-width="1.5"/>
+                        <text x="265" y="152" font-family="Poppins, sans-serif" font-size="11" font-weight="bold" fill="#1B4332">Categorized Expenses &amp; Report</text>
+                        <line x1="265" y1="162" x2="500" y2="162" stroke="#CED4DA"/>
+                        <rect x="265" y="172" width="235" height="22" rx="3" fill="#FFFFFF"/>
+                        <text x="273" y="186" font-family="Inter, sans-serif" font-size="10" fill="#1F2937">Supermarket| Food | $120.00</text>
+                        <rect x="265" y="200" width="235" height="22" rx="3" fill="#FFFFFF"/>
+                        <text x="273" y="214" font-family="Inter, sans-serif" font-size="10" fill="#1F2937">Electric Bill | Utilities | $85.00</text>
+                        <rect x="265" y="228" width="235" height="22" rx="3" fill="#FFFFFF"/>
+                        <text x="273" y="242" font-family="Inter, sans-serif" font-size="10" fill="#1F2937">Gas Station | Transport | $45.00</text>
+                        
+                        <!-- caja de reporte sumarizado -->
+                        <rect x="265" y="262" width="235" height="48" rx="4" fill="#E9ECEF" stroke="#1B4332" stroke-dasharray="4"/>
+                        <text x="275" y="282" font-family="Inter, sans-serif" font-size="10" fill="#1B4332">Dynamic Report Summary Modal / Panel</text>
+                        <text x="275" y="297" font-family="Inter, sans-serif" font-size="9" fill="#1F2937">(Totals by category + % of budget used)</text>
+
+                        <!-- el footer -->
+                        <rect x="5" y="345" width="530" height="30" rx="6" fill="#1B4332"/>
+                    </svg>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 | ClearBudget Website Planning Document - Sebastian Medina | WDD 131</p>
+    </footer>
+</body>
+</html>
