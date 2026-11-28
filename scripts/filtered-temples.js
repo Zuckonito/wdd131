@@ -80,7 +80,7 @@ const temples = [
     dedicated: "2018, October, 28",
     area: 23095,
     imageUrl:
-    "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/concepcion-chile/400x250/concepcion-chile-temple-2156224-wallpaper.jpg"
+    "https://churchofjesuschristtemples.org/assets/img/temples/concepcion-chile-temple/concepcion-chile-temple-273-main.jpg"
   },
   {
     templeName: "Salt Lake Utah",
