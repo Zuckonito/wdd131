@@ -1,0 +1,29 @@
+.menu-toggle {
+  display: none;
+}
+
+.site-nav {
+  display: flex;
+  width: auto;
+  flex-direction: row;
+  align-items: center;
+}
+
+.summary-grid,
+.split-list {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.workspace-grid {
+  grid-template-columns: 1fr 1.2fr;
+  align-items: start;
+}
+
+.feature-strip,
+.guide-media {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.field-row {
+  grid-template-columns: 1fr 1fr;
+}

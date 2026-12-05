@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Review your ClearBudget category breakdown, budget usage percentage, and printable summary.">
+  <meta name="author" content="Sebastian Medina">
+  <title>ClearBudget | Summary Report</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/large.css" media="(min-width: 768px)">
+  <script src="scripts/app.js" defer></script>
+</head>
+<body data-page="report">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="44" height="44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="16" width="48" height="34" rx="6" fill="#1B4332"/>
+            <path d="M42 28H56V38H42C39.2386 38 37 35.7614 37 33C37 30.2386 39.2386 28 42 28Z" fill="#D97706"/>
+            <circle cx="42" cy="33" r="2.5" fill="#F8F9FA"/>
+            <path d="M16 16V13C16 10.7909 17.7909 9 20 9H46" stroke="#1B4332" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">ClearBudget</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        Menu
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Tracker</a>
+        <a href="report.html" aria-current="page">Report</a>
+        <a href="tips.html">Budget Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <section class="intro-bar">
+      <div>
+        <h1>Weekly &amp; Monthly Report</h1>
+        <p>Inspect totals by category, find your largest expense group, or reset your records.</p>
+      </div>
+      <div class="action-row">
+        <button type="button" class="btn btn-accent" id="copy-report-btn">Copy Summary</button>
+        <button type="button" class="btn btn-primary" id="clear-data-btn">Clear Expenses</button>
+      </div>
+    </section>
+
+    <section class="summary-grid" aria-label="Report totals">
+      <article class="card summary-card">
+        <h2>Budget Limit</h2>
+        <p class="metric" id="report-budget">$0.00</p>
+      </article>
+      <article class="card summary-card">
+        <h2>Total Spent</h2>
+        <p class="metric" id="report-spent">$0.00</p>
+      </article>
+      <article class="card summary-card">
+        <h2>Remaining Funds</h2>
+        <p class="metric" id="report-remaining">$0.00</p>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Category Breakdown</h2>
+      <div class="table-wrap">
+        <table class="report-table">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Entries</th>
+              <th>Total</th>
+              <th>Share of Spending</th>
+            </tr>
+          </thead>
+          <tbody id="category-breakdown-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Plain-Text Summary</h2>
+      <pre class="summary-box" id="text-report-output"></pre>
+      <p class="form-feedback" id="report-feedback" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> ClearBudget. 2026 - Sebastian Medina.</p>
+      <a href="references.html">References</a>
+    </div>
+  </footer>
+</body>
+</html>
